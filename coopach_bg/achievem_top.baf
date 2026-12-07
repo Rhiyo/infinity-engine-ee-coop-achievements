@@ -1,4 +1,3990 @@
 IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_A_BATTLE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_A_BATTLE","GLOBAL",1)
+    SetGlobal("ACH_A_BATTLE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ABSOLUTE_POWER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ABSOLUTE_POWER","GLOBAL",1)
+    SetGlobal("ACH_ABSOLUTE_POWER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_A_COMPLETE_SET","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_A_COMPLETE_SET","GLOBAL",1)
+    SetGlobal("ACH_A_COMPLETE_SET","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_A_CRITICAL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_A_CRITICAL","GLOBAL",1)
+    SetGlobal("ACH_A_CRITICAL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ACROSS_THE_SEA","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ACROSS_THE_SEA","GLOBAL",1)
+    SetGlobal("ACH_ACROSS_THE_SEA","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_A_DARING_ESCAPE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_A_DARING_ESCAPE","GLOBAL",1)
+    SetGlobal("ACH_A_DARING_ESCAPE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ALL_THE_ALLIES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ALL_THE_ALLIES","GLOBAL",1)
+    SetGlobal("ACH_ALL_THE_ALLIES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ALL_THE_ENEMIES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ALL_THE_ENEMIES","GLOBAL",1)
+    SetGlobal("ACH_ALL_THE_ENEMIES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ALL_THE_OPTIONS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ALL_THE_OPTIONS","GLOBAL",1)
+    SetGlobal("ACH_ALL_THE_OPTIONS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_A_LONG","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_A_LONG","GLOBAL",1)
+    SetGlobal("ACH_A_LONG","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_AMENDMENTS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_AMENDMENTS","GLOBAL",1)
+    SetGlobal("ACH_AMENDMENTS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_AN_ANCIENT_EVIL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_AN_ANCIENT_EVIL","GLOBAL",1)
+    SetGlobal("ACH_AN_ANCIENT_EVIL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ANCIENT_POWER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ANCIENT_POWER","GLOBAL",1)
+    SetGlobal("ACH_ANCIENT_POWER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_APPEAL_TO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_APPEAL_TO","GLOBAL",1)
+    SetGlobal("ACH_APPEAL_TO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_A_REUNION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_A_REUNION","GLOBAL",1)
+    SetGlobal("ACH_A_REUNION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_A_SISTERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_A_SISTERS","GLOBAL",1)
+    SetGlobal("ACH_A_SISTERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ATONEMENT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ATONEMENT","GLOBAL",1)
+    SetGlobal("ACH_ATONEMENT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_A_WORK_OF_ART","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_A_WORK_OF_ART","GLOBAL",1)
+    SetGlobal("ACH_A_WORK_OF_ART","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_BACK_TO_BASICS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_BACK_TO_BASICS","GLOBAL",1)
+    SetGlobal("ACH_BACK_TO_BASICS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_BANDITS_BANISHED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_BANDITS_BANISHED","GLOBAL",1)
+    SetGlobal("ACH_BANDITS_BANISHED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_BEST_DAY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_BEST_DAY","GLOBAL",1)
+    SetGlobal("ACH_BEST_DAY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_BEST_FRIENDS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_BEST_FRIENDS","GLOBAL",1)
+    SetGlobal("ACH_BEST_FRIENDS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_BLACK_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_BLACK_DRAGON_SLAYER","GLOBAL",1)
+    SetGlobal("ACH_BLACK_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_BLESSED_BY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_BLESSED_BY","GLOBAL",1)
+    SetGlobal("ACH_BLESSED_BY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_BREAKING","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_BREAKING","GLOBAL",1)
+    SetGlobal("ACH_BREAKING","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_CABIN_IN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_CABIN_IN","GLOBAL",1)
+    SetGlobal("ACH_CABIN_IN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_CLOSE_THE_EYE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_CLOSE_THE_EYE","GLOBAL",1)
+    SetGlobal("ACH_CLOSE_THE_EYE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_COMPLETIONIST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_COMPLETIONIST","GLOBAL",1)
+    SetGlobal("ACH_COMPLETIONIST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DAMSEL_OUT_OF_DISTRESS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DAMSEL_OUT_OF_DISTRESS","GLOBAL",1)
+    SetGlobal("ACH_DAMSEL_OUT_OF_DISTRESS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DARK_ALLY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DARK_ALLY","GLOBAL",1)
+    SetGlobal("ACH_DARK_ALLY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DARK_PLACES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DARK_PLACES","GLOBAL",1)
+    SetGlobal("ACH_DARK_PLACES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DARKSEER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DARKSEER","GLOBAL",1)
+    SetGlobal("ACH_DARKSEER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DEFENDER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DEFENDER","GLOBAL",1)
+    SetGlobal("ACH_DEFENDER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DETAILED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DETAILED","GLOBAL",1)
+    SetGlobal("ACH_DETAILED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DIFFUSION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DIFFUSION","GLOBAL",1)
+    SetGlobal("ACH_DIFFUSION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DIVINE_DOMAIN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DIVINE_DOMAIN","GLOBAL",1)
+    SetGlobal("ACH_DIVINE_DOMAIN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DIVINE_PACT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DIVINE_PACT","GLOBAL",1)
+    SetGlobal("ACH_DIVINE_PACT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DONT_MIND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DONT_MIND","GLOBAL",1)
+    SetGlobal("ACH_DONT_MIND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DOUBLE_CROSS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DOUBLE_CROSS","GLOBAL",1)
+    SetGlobal("ACH_DOUBLE_CROSS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DRAGONS_DEMISE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DRAGONS_DEMISE","GLOBAL",1)
+    SetGlobal("ACH_DRAGONS_DEMISE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DRAGON_SLAYER","GLOBAL",1)
+    SetGlobal("ACH_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_DUMATHOINS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_DUMATHOINS","GLOBAL",1)
+    SetGlobal("ACH_DUMATHOINS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ENTERTAINED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ENTERTAINED","GLOBAL",1)
+    SetGlobal("ACH_ENTERTAINED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_EPIC_MAGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_EPIC_MAGE","GLOBAL",1)
+    SetGlobal("ACH_EPIC_MAGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_EPIC_PRIEST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_EPIC_PRIEST","GLOBAL",1)
+    SetGlobal("ACH_EPIC_PRIEST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_EPIC_ROGUE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_EPIC_ROGUE","GLOBAL",1)
+    SetGlobal("ACH_EPIC_ROGUE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_EPIC_WARRIOR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_EPIC_WARRIOR","GLOBAL",1)
+    SetGlobal("ACH_EPIC_WARRIOR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_EXPLORER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_EXPLORER","GLOBAL",1)
+    SetGlobal("ACH_EXPLORER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FAERUNIAN_IDOL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FAERUNIAN_IDOL","GLOBAL",1)
+    SetGlobal("ACH_FAERUNIAN_IDOL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FAMILY_MATTERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FAMILY_MATTERS","GLOBAL",1)
+    SetGlobal("ACH_FAMILY_MATTERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FAMILY_REUNION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FAMILY_REUNION","GLOBAL",1)
+    SetGlobal("ACH_FAMILY_REUNION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FAMILY_SECRETS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FAMILY_SECRETS","GLOBAL",1)
+    SetGlobal("ACH_FAMILY_SECRETS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FANG_AND_CLAW","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FANG_AND_CLAW","GLOBAL",1)
+    SetGlobal("ACH_FANG_AND_CLAW","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FAR_OUT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FAR_OUT","GLOBAL",1)
+    SetGlobal("ACH_FAR_OUT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FELLING_THE_GIANT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FELLING_THE_GIANT","GLOBAL",1)
+    SetGlobal("ACH_FELLING_THE_GIANT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FISHERMENS_FOE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FISHERMENS_FOE","GLOBAL",1)
+    SetGlobal("ACH_FISHERMENS_FOE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FISHERMENS_FRIEND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FISHERMENS_FRIEND","GLOBAL",1)
+    SetGlobal("ACH_FISHERMENS_FRIEND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FLYING","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FLYING","GLOBAL",1)
+    SetGlobal("ACH_FLYING","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FORESHADOWING","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FORESHADOWING","GLOBAL",1)
+    SetGlobal("ACH_FORESHADOWING","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FOREST_FRIEND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FOREST_FRIEND","GLOBAL",1)
+    SetGlobal("ACH_FOREST_FRIEND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FOUR_ON_ONE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FOUR_ON_ONE","GLOBAL",1)
+    SetGlobal("ACH_FOUR_ON_ONE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FREEDOM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FREEDOM","GLOBAL",1)
+    SetGlobal("ACH_FREEDOM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FRIENDLY_FACES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FRIENDLY_FACES","GLOBAL",1)
+    SetGlobal("ACH_FRIENDLY_FACES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FRIEND_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FRIEND_OF","GLOBAL",1)
+    SetGlobal("ACH_FRIEND_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FRIEND_OF_DARKNESS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FRIEND_OF_DARKNESS","GLOBAL",1)
+    SetGlobal("ACH_FRIEND_OF_DARKNESS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FRIENDS_LIKE_THESE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FRIENDS_LIKE_THESE","GLOBAL",1)
+    SetGlobal("ACH_FRIENDS_LIKE_THESE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_FURY_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_FURY_OF","GLOBAL",1)
+    SetGlobal("ACH_FURY_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_GALLORS_PLOT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_GALLORS_PLOT","GLOBAL",1)
+    SetGlobal("ACH_GALLORS_PLOT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_GET_OUT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_GET_OUT","GLOBAL",1)
+    SetGlobal("ACH_GET_OUT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_GIVE_THE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_GIVE_THE","GLOBAL",1)
+    SetGlobal("ACH_GIVE_THE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_GODLIKE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_GODLIKE","GLOBAL",1)
+    SetGlobal("ACH_GODLIKE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_GRANDMASTER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_GRANDMASTER","GLOBAL",1)
+    SetGlobal("ACH_GRANDMASTER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_GREEN_DRAGON_SAVIOUR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_GREEN_DRAGON_SAVIOUR","GLOBAL",1)
+    SetGlobal("ACH_GREEN_DRAGON_SAVIOUR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_GRIM_DEEDS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_GRIM_DEEDS","GLOBAL",1)
+    SetGlobal("ACH_GRIM_DEEDS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_GRUB_DOUBLED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_GRUB_DOUBLED","GLOBAL",1)
+    SetGlobal("ACH_GRUB_DOUBLED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_GUILD_TIMES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_GUILD_TIMES","GLOBAL",1)
+    SetGlobal("ACH_GUILD_TIMES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HARPERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HARPERS","GLOBAL",1)
+    SetGlobal("ACH_HARPERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HASTY_RETREAT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HASTY_RETREAT","GLOBAL",1)
+    SetGlobal("ACH_HASTY_RETREAT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HEART_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HEART_OF","GLOBAL",1)
+    SetGlobal("ACH_HEART_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HEAVY_IS_THE_HEAD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HEAVY_IS_THE_HEAD","GLOBAL",1)
+    SetGlobal("ACH_HEAVY_IS_THE_HEAD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HELLS_POCKET","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HELLS_POCKET","GLOBAL",1)
+    SetGlobal("ACH_HELLS_POCKET","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HERO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HERO","GLOBAL",1)
+    SetGlobal("ACH_HERO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HERO_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HERO_OF","GLOBAL",1)
+    SetGlobal("ACH_HERO_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HES_JUST_MISUNDERSTOOD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HES_JUST_MISUNDERSTOOD","GLOBAL",1)
+    SetGlobal("ACH_HES_JUST_MISUNDERSTOOD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HE_STARTED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HE_STARTED","GLOBAL",1)
+    SetGlobal("ACH_HE_STARTED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HOMECOMING","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HOMECOMING","GLOBAL",1)
+    SetGlobal("ACH_HOMECOMING","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_HOME_GROVE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_HOME_GROVE","GLOBAL",1)
+    SetGlobal("ACH_HOME_GROVE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_I_DONT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_I_DONT","GLOBAL",1)
+    SetGlobal("ACH_I_DONT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_I_DUB","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_I_DUB","GLOBAL",1)
+    SetGlobal("ACH_I_DUB","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ILL_KEEP","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ILL_KEEP","GLOBAL",1)
+    SetGlobal("ACH_ILL_KEEP","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_IM_A_WIZARD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_IM_A_WIZARD","GLOBAL",1)
+    SetGlobal("ACH_IM_A_WIZARD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_IN_BALDURANS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_IN_BALDURANS","GLOBAL",1)
+    SetGlobal("ACH_IN_BALDURANS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_INMATES_RUNNING_THE_ASYLUM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_INMATES_RUNNING_THE_ASYLUM","GLOBAL",1)
+    SetGlobal("ACH_INMATES_RUNNING_THE_ASYLUM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_INSIDE_JOB","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_INSIDE_JOB","GLOBAL",1)
+    SetGlobal("ACH_INSIDE_JOB","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_IN_THE_NAME_OF_THE_FATHER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_IN_THE_NAME_OF_THE_FATHER","GLOBAL",1)
+    SetGlobal("ACH_IN_THE_NAME_OF_THE_FATHER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_IT_WASNT_ME","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_IT_WASNT_ME","GLOBAL",1)
+    SetGlobal("ACH_IT_WASNT_ME","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_JUDGE_JURY_EXECUTIONER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_JUDGE_JURY_EXECUTIONER","GLOBAL",1)
+    SetGlobal("ACH_JUDGE_JURY_EXECUTIONER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_JUGGERNAUT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_JUGGERNAUT","GLOBAL",1)
+    SetGlobal("ACH_JUGGERNAUT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_KANAGLYM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_KANAGLYM","GLOBAL",1)
+    SetGlobal("ACH_KANAGLYM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_KNOW_THYSELF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_KNOW_THYSELF","GLOBAL",1)
+    SetGlobal("ACH_KNOW_THYSELF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_LEAVE_NO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_LEAVE_NO","GLOBAL",1)
+    SetGlobal("ACH_LEAVE_NO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_LEGENDARY_RELIC","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_LEGENDARY_RELIC","GLOBAL",1)
+    SetGlobal("ACH_LEGENDARY_RELIC","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_LIGHT_IN_DARKNESS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_LIGHT_IN_DARKNESS","GLOBAL",1)
+    SetGlobal("ACH_LIGHT_IN_DARKNESS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_LORD_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_LORD_OF","GLOBAL",1)
+    SetGlobal("ACH_LORD_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_LOREMASTER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_LOREMASTER","GLOBAL",1)
+    SetGlobal("ACH_LOREMASTER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_LOVERS_REDEMPTION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_LOVERS_REDEMPTION","GLOBAL",1)
+    SetGlobal("ACH_LOVERS_REDEMPTION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_LOVERS_SACRIFICE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_LOVERS_SACRIFICE","GLOBAL",1)
+    SetGlobal("ACH_LOVERS_SACRIFICE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_MASTER_THIEF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_MASTER_THIEF","GLOBAL",1)
+    SetGlobal("ACH_MASTER_THIEF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_MERCENARY_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_MERCENARY_OF","GLOBAL",1)
+    SetGlobal("ACH_MERCENARY_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_MURDER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_MURDER","GLOBAL",1)
+    SetGlobal("ACH_MURDER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_NATURE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_NATURE","GLOBAL",1)
+    SetGlobal("ACH_NATURE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_NEWER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_NEWER","GLOBAL",1)
+    SetGlobal("ACH_NEWER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_NEW_OWNERSHIP","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_NEW_OWNERSHIP","GLOBAL",1)
+    SetGlobal("ACH_NEW_OWNERSHIP","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_NOBLE_ASSISTANT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_NOBLE_ASSISTANT","GLOBAL",1)
+    SetGlobal("ACH_NOBLE_ASSISTANT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_NO_CHILD_LEFT_BEHIND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_NO_CHILD_LEFT_BEHIND","GLOBAL",1)
+    SetGlobal("ACH_NO_CHILD_LEFT_BEHIND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_NOT_THE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_NOT_THE","GLOBAL",1)
+    SetGlobal("ACH_NOT_THE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_OATHBREAKER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_OATHBREAKER","GLOBAL",1)
+    SetGlobal("ACH_OATHBREAKER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ONLY_MOSTLY_DEAD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ONLY_MOSTLY_DEAD","GLOBAL",1)
+    SetGlobal("ACH_ONLY_MOSTLY_DEAD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ON_MY_OWN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ON_MY_OWN","GLOBAL",1)
+    SetGlobal("ACH_ON_MY_OWN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ON_MY_OWN_AGAIN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ON_MY_OWN_AGAIN","GLOBAL",1)
+    SetGlobal("ACH_ON_MY_OWN_AGAIN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ON_THE_TRAIL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ON_THE_TRAIL","GLOBAL",1)
+    SetGlobal("ACH_ON_THE_TRAIL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_ORDERLY_SURROUNDINGS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_ORDERLY_SURROUNDINGS","GLOBAL",1)
+    SetGlobal("ACH_ORDERLY_SURROUNDINGS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_PAINFUL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_PAINFUL","GLOBAL",1)
+    SetGlobal("ACH_PAINFUL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_PEACE_AT_LAST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_PEACE_AT_LAST","GLOBAL",1)
+    SetGlobal("ACH_PEACE_AT_LAST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_PHILISTINE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_PHILISTINE","GLOBAL",1)
+    SetGlobal("ACH_PHILISTINE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_PICKING_SIDES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_PICKING_SIDES","GLOBAL",1)
+    SetGlobal("ACH_PICKING_SIDES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_PLANEHOPPER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_PLANEHOPPER","GLOBAL",1)
+    SetGlobal("ACH_PLANEHOPPER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_PROUD_OF_YOURSELF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_PROUD_OF_YOURSELF","GLOBAL",1)
+    SetGlobal("ACH_PROUD_OF_YOURSELF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_RED_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_RED_DRAGON_SLAYER","GLOBAL",1)
+    SetGlobal("ACH_RED_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_REMOTE_CONTROL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_REMOTE_CONTROL","GLOBAL",1)
+    SetGlobal("ACH_REMOTE_CONTROL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_RESTORED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_RESTORED","GLOBAL",1)
+    SetGlobal("ACH_RESTORED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_RETURN_TO_THE_SURFACE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_RETURN_TO_THE_SURFACE","GLOBAL",1)
+    SetGlobal("ACH_RETURN_TO_THE_SURFACE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_REUNION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_REUNION","GLOBAL",1)
+    SetGlobal("ACH_REUNION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_REUNITED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_REUNITED","GLOBAL",1)
+    SetGlobal("ACH_REUNITED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_REVERED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_REVERED","GLOBAL",1)
+    SetGlobal("ACH_REVERED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_RIDDLEMASTER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_RIDDLEMASTER","GLOBAL",1)
+    SetGlobal("ACH_RIDDLEMASTER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SACRIFICES_MUST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SACRIFICES_MUST","GLOBAL",1)
+    SetGlobal("ACH_SACRIFICES_MUST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SAFE_FOR_NOW","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SAFE_FOR_NOW","GLOBAL",1)
+    SetGlobal("ACH_SAFE_FOR_NOW","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SAVE_THE_COW","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SAVE_THE_COW","GLOBAL",1)
+    SetGlobal("ACH_SAVE_THE_COW","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SCALES_OF_THE_BEAST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SCALES_OF_THE_BEAST","GLOBAL",1)
+    SetGlobal("ACH_SCALES_OF_THE_BEAST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SCENT_OF_A_KOBOLD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SCENT_OF_A_KOBOLD","GLOBAL",1)
+    SetGlobal("ACH_SCENT_OF_A_KOBOLD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SECOND_CHANCE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SECOND_CHANCE","GLOBAL",1)
+    SetGlobal("ACH_SECOND_CHANCE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SEEKER_OF_SECRETS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SEEKER_OF_SECRETS","GLOBAL",1)
+    SetGlobal("ACH_SEEKER_OF_SECRETS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SHADOW_ALLY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SHADOW_ALLY","GLOBAL",1)
+    SetGlobal("ACH_SHADOW_ALLY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SHADOW_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SHADOW_DRAGON_SLAYER","GLOBAL",1)
+    SetGlobal("ACH_SHADOW_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SIEZE_THE_THRONE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SIEZE_THE_THRONE","GLOBAL",1)
+    SetGlobal("ACH_SIEZE_THE_THRONE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SILVER_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SILVER_DRAGON_SLAYER","GLOBAL",1)
+    SetGlobal("ACH_SILVER_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SISTERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SISTERS","GLOBAL",1)
+    SetGlobal("ACH_SISTERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SOBERING_NEWS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SOBERING_NEWS","GLOBAL",1)
+    SetGlobal("ACH_SOBERING_NEWS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SOLAR_SUPREMACY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SOLAR_SUPREMACY","GLOBAL",1)
+    SetGlobal("ACH_SOLAR_SUPREMACY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_SPHERICAL_STRONGHOLD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_SPHERICAL_STRONGHOLD","GLOBAL",1)
+    SetGlobal("ACH_SPHERICAL_STRONGHOLD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_STAKED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_STAKED","GLOBAL",1)
+    SetGlobal("ACH_STAKED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_STAND_ALONE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_STAND_ALONE","GLOBAL",1)
+    SetGlobal("ACH_STAND_ALONE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_STONE_TO_FLESH","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_STONE_TO_FLESH","GLOBAL",1)
+    SetGlobal("ACH_STONE_TO_FLESH","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_STRANGE_BED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_STRANGE_BED","GLOBAL",1)
+    SetGlobal("ACH_STRANGE_BED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_STRING_CUTTER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_STRING_CUTTER","GLOBAL",1)
+    SetGlobal("ACH_STRING_CUTTER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THATS_EVIL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THATS_EVIL","GLOBAL",1)
+    SetGlobal("ACH_THATS_EVIL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_BOOK","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_BOOK","GLOBAL",1)
+    SetGlobal("ACH_THE_BOOK","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_DEVIL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_DEVIL","GLOBAL",1)
+    SetGlobal("ACH_THE_DEVIL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_END","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_END","GLOBAL",1)
+    SetGlobal("ACH_THE_END","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_FIFTH_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_FIFTH_CHALLENGE","GLOBAL",1)
+    SetGlobal("ACH_THE_FIFTH_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_FIRST_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_FIRST_CHALLENGE","GLOBAL",1)
+    SetGlobal("ACH_THE_FIRST_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_FORTH_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_FORTH_CHALLENGE","GLOBAL",1)
+    SetGlobal("ACH_THE_FORTH_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_GREAT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_GREAT","GLOBAL",1)
+    SetGlobal("ACH_THE_GREAT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_HARD_WAY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_HARD_WAY","GLOBAL",1)
+    SetGlobal("ACH_THE_HARD_WAY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_HOLY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_HOLY","GLOBAL",1)
+    SetGlobal("ACH_THE_HOLY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_KEY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_KEY","GLOBAL",1)
+    SetGlobal("ACH_THE_KEY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_LAST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_LAST","GLOBAL",1)
+    SetGlobal("ACH_THE_LAST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_LEGEND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_LEGEND","GLOBAL",1)
+    SetGlobal("ACH_THE_LEGEND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_NETHER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_NETHER","GLOBAL",1)
+    SetGlobal("ACH_THE_NETHER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_OG","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_OG","GLOBAL",1)
+    SetGlobal("ACH_THE_OG","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_PLAYS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_PLAYS","GLOBAL",1)
+    SetGlobal("ACH_THE_PLAYS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_SECOND_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_SECOND_CHALLENGE","GLOBAL",1)
+    SetGlobal("ACH_THE_SECOND_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_SEVEN_STATUES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_SEVEN_STATUES","GLOBAL",1)
+    SetGlobal("ACH_THE_SEVEN_STATUES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_STONE_CLERIC","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_STONE_CLERIC","GLOBAL",1)
+    SetGlobal("ACH_THE_STONE_CLERIC","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_THIRD_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_THIRD_CHALLENGE","GLOBAL",1)
+    SetGlobal("ACH_THE_THIRD_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THE_WRITTEN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THE_WRITTEN","GLOBAL",1)
+    SetGlobal("ACH_THE_WRITTEN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THIS_BELONGS_IN_A_MUSEUM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THIS_BELONGS_IN_A_MUSEUM","GLOBAL",1)
+    SetGlobal("ACH_THIS_BELONGS_IN_A_MUSEUM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_THOROUGH","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_THOROUGH","GLOBAL",1)
+    SetGlobal("ACH_THOROUGH","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TIAX_COMMANDS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TIAX_COMMANDS","GLOBAL",1)
+    SetGlobal("ACH_TIAX_COMMANDS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TIME_TO_SLAY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TIME_TO_SLAY","GLOBAL",1)
+    SetGlobal("ACH_TIME_TO_SLAY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TO_HELL_AND_BACK","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TO_HELL_AND_BACK","GLOBAL",1)
+    SetGlobal("ACH_TO_HELL_AND_BACK","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TOOK_A_CHANCE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TOOK_A_CHANCE","GLOBAL",1)
+    SetGlobal("ACH_TOOK_A_CHANCE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TO_THE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TO_THE","GLOBAL",1)
+    SetGlobal("ACH_TO_THE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TRADE_MUST_FLOW","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TRADE_MUST_FLOW","GLOBAL",1)
+    SetGlobal("ACH_TRADE_MUST_FLOW","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TRAPPED_INTO_THE_VOID","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TRAPPED_INTO_THE_VOID","GLOBAL",1)
+    SetGlobal("ACH_TRAPPED_INTO_THE_VOID","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TRIPLE_CROSS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TRIPLE_CROSS","GLOBAL",1)
+    SetGlobal("ACH_TRIPLE_CROSS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TRIVIUM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TRIVIUM","GLOBAL",1)
+    SetGlobal("ACH_TRIVIUM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_TWISTED_VICTORY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_TWISTED_VICTORY","GLOBAL",1)
+    SetGlobal("ACH_TWISTED_VICTORY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_UNKNOWN_RISKS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_UNKNOWN_RISKS","GLOBAL",1)
+    SetGlobal("ACH_UNKNOWN_RISKS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_UNPETRIFIED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_UNPETRIFIED","GLOBAL",1)
+    SetGlobal("ACH_UNPETRIFIED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_UNPOPULAR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_UNPOPULAR","GLOBAL",1)
+    SetGlobal("ACH_UNPOPULAR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_UNTOUCHABLE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_UNTOUCHABLE","GLOBAL",1)
+    SetGlobal("ACH_UNTOUCHABLE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_URGE_TO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_URGE_TO","GLOBAL",1)
+    SetGlobal("ACH_URGE_TO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_USE_YOUR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_USE_YOUR","GLOBAL",1)
+    SetGlobal("ACH_USE_YOUR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_VICTORY_IS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_VICTORY_IS","GLOBAL",1)
+    SetGlobal("ACH_VICTORY_IS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_VILLAIN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_VILLAIN","GLOBAL",1)
+    SetGlobal("ACH_VILLAIN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WAND_COLLECTOR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WAND_COLLECTOR","GLOBAL",1)
+    SetGlobal("ACH_WAND_COLLECTOR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WATER_WATER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WATER_WATER","GLOBAL",1)
+    SetGlobal("ACH_WATER_WATER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WELCOME_BROTHER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WELCOME_BROTHER","GLOBAL",1)
+    SetGlobal("ACH_WELCOME_BROTHER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WELL_DONE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WELL_DONE","GLOBAL",1)
+    SetGlobal("ACH_WELL_DONE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WELL_ITS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WELL_ITS","GLOBAL",1)
+    SetGlobal("ACH_WELL_ITS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WHIPPED_INTO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WHIPPED_INTO","GLOBAL",1)
+    SetGlobal("ACH_WHIPPED_INTO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WITCH_SAVIOUR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WITCH_SAVIOUR","GLOBAL",1)
+    SetGlobal("ACH_WITCH_SAVIOUR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WITCH_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WITCH_SLAYER","GLOBAL",1)
+    SetGlobal("ACH_WITCH_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WORST_BODYGUARD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WORST_BODYGUARD","GLOBAL",1)
+    SetGlobal("ACH_WORST_BODYGUARD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_WORST_DAY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_WORST_DAY","GLOBAL",1)
+    SetGlobal("ACH_WORST_DAY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_YOU_CHOSE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_YOU_CHOSE","GLOBAL",1)
+    SetGlobal("ACH_YOU_CHOSE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("ACH_YOUR_FATHERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ACH_YOUR_FATHERS","GLOBAL",1)
+    SetGlobal("ACH_YOUR_FATHERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_REANNOUNCE","GLOBAL",0)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_A_BATTLE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_A_BATTLE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ABSOLUTE_POWER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ABSOLUTE_POWER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_A_COMPLETE_SET","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_A_COMPLETE_SET","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_A_CRITICAL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_A_CRITICAL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ACROSS_THE_SEA","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ACROSS_THE_SEA","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_A_DARING_ESCAPE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_A_DARING_ESCAPE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ALL_THE_ALLIES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ALL_THE_ALLIES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ALL_THE_ENEMIES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ALL_THE_ENEMIES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ALL_THE_OPTIONS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ALL_THE_OPTIONS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_A_LONG","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_A_LONG","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_AMENDMENTS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_AMENDMENTS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_AN_ANCIENT_EVIL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_AN_ANCIENT_EVIL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ANCIENT_POWER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ANCIENT_POWER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_APPEAL_TO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_APPEAL_TO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_A_REUNION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_A_REUNION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_A_SISTERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_A_SISTERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ATONEMENT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ATONEMENT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_A_WORK_OF_ART","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_A_WORK_OF_ART","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_BACK_TO_BASICS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BACK_TO_BASICS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_BANDITS_BANISHED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BANDITS_BANISHED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_BEST_DAY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BEST_DAY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_BEST_FRIENDS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BEST_FRIENDS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_BLACK_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BLACK_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_BLESSED_BY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BLESSED_BY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_BREAKING","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BREAKING","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_CABIN_IN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_CABIN_IN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_CLOSE_THE_EYE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_CLOSE_THE_EYE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_COMPLETIONIST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_COMPLETIONIST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DAMSEL_OUT_OF_DISTRESS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DAMSEL_OUT_OF_DISTRESS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DARK_ALLY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DARK_ALLY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DARK_PLACES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DARK_PLACES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DARKSEER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DARKSEER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DEFENDER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DEFENDER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DETAILED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DETAILED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DIFFUSION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DIFFUSION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DIVINE_DOMAIN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DIVINE_DOMAIN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DIVINE_PACT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DIVINE_PACT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DONT_MIND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DONT_MIND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DOUBLE_CROSS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DOUBLE_CROSS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DRAGONS_DEMISE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DRAGONS_DEMISE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_DUMATHOINS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_DUMATHOINS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ENTERTAINED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ENTERTAINED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_EPIC_MAGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_EPIC_MAGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_EPIC_PRIEST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_EPIC_PRIEST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_EPIC_ROGUE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_EPIC_ROGUE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_EPIC_WARRIOR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_EPIC_WARRIOR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_EXPLORER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_EXPLORER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FAERUNIAN_IDOL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FAERUNIAN_IDOL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FAMILY_MATTERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FAMILY_MATTERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FAMILY_REUNION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FAMILY_REUNION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FAMILY_SECRETS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FAMILY_SECRETS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FANG_AND_CLAW","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FANG_AND_CLAW","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FAR_OUT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FAR_OUT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FELLING_THE_GIANT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FELLING_THE_GIANT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FISHERMENS_FOE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FISHERMENS_FOE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FISHERMENS_FRIEND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FISHERMENS_FRIEND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FLYING","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FLYING","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FORESHADOWING","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FORESHADOWING","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FOREST_FRIEND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FOREST_FRIEND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FOUR_ON_ONE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FOUR_ON_ONE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FREEDOM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FREEDOM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FRIENDLY_FACES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FRIENDLY_FACES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FRIEND_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FRIEND_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FRIEND_OF_DARKNESS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FRIEND_OF_DARKNESS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FRIENDS_LIKE_THESE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FRIENDS_LIKE_THESE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_FURY_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_FURY_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_GALLORS_PLOT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_GALLORS_PLOT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_GET_OUT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_GET_OUT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_GIVE_THE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_GIVE_THE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_GODLIKE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_GODLIKE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_GRANDMASTER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_GRANDMASTER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_GREEN_DRAGON_SAVIOUR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_GREEN_DRAGON_SAVIOUR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_GRIM_DEEDS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_GRIM_DEEDS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_GRUB_DOUBLED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_GRUB_DOUBLED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_GUILD_TIMES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_GUILD_TIMES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HARPERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HARPERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HASTY_RETREAT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HASTY_RETREAT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HEART_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HEART_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HEAVY_IS_THE_HEAD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HEAVY_IS_THE_HEAD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HELLS_POCKET","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HELLS_POCKET","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HERO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HERO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HERO_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HERO_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HES_JUST_MISUNDERSTOOD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HES_JUST_MISUNDERSTOOD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HE_STARTED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HE_STARTED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HOMECOMING","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HOMECOMING","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_HOME_GROVE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_HOME_GROVE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_I_DONT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_I_DONT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_I_DUB","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_I_DUB","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ILL_KEEP","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ILL_KEEP","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_IM_A_WIZARD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_IM_A_WIZARD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_IN_BALDURANS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_IN_BALDURANS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_INMATES_RUNNING_THE_ASYLUM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_INMATES_RUNNING_THE_ASYLUM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_INSIDE_JOB","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_INSIDE_JOB","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_IN_THE_NAME_OF_THE_FATHER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_IN_THE_NAME_OF_THE_FATHER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_IT_WASNT_ME","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_IT_WASNT_ME","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_JUDGE_JURY_EXECUTIONER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_JUDGE_JURY_EXECUTIONER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_JUGGERNAUT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_JUGGERNAUT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_KANAGLYM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_KANAGLYM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_KNOW_THYSELF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_KNOW_THYSELF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_LEAVE_NO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_LEAVE_NO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_LEGENDARY_RELIC","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_LEGENDARY_RELIC","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_LIGHT_IN_DARKNESS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_LIGHT_IN_DARKNESS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_LORD_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_LORD_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_LOREMASTER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_LOREMASTER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_LOVERS_REDEMPTION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_LOVERS_REDEMPTION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_LOVERS_SACRIFICE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_LOVERS_SACRIFICE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_MASTER_THIEF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_MASTER_THIEF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_MERCENARY_OF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_MERCENARY_OF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_MURDER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_MURDER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_NATURE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_NATURE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_NEWER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_NEWER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_NEW_OWNERSHIP","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_NEW_OWNERSHIP","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_NOBLE_ASSISTANT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_NOBLE_ASSISTANT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_NO_CHILD_LEFT_BEHIND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_NO_CHILD_LEFT_BEHIND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_NOT_THE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_NOT_THE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_OATHBREAKER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_OATHBREAKER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ONLY_MOSTLY_DEAD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ONLY_MOSTLY_DEAD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ON_MY_OWN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ON_MY_OWN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ON_MY_OWN_AGAIN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ON_MY_OWN_AGAIN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ON_THE_TRAIL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ON_THE_TRAIL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_ORDERLY_SURROUNDINGS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_ORDERLY_SURROUNDINGS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_PAINFUL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_PAINFUL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_PEACE_AT_LAST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_PEACE_AT_LAST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_PHILISTINE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_PHILISTINE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_PICKING_SIDES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_PICKING_SIDES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_PLANEHOPPER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_PLANEHOPPER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_PROUD_OF_YOURSELF","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_PROUD_OF_YOURSELF","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_RED_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_RED_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_REMOTE_CONTROL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_REMOTE_CONTROL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_RESTORED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_RESTORED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_RETURN_TO_THE_SURFACE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_RETURN_TO_THE_SURFACE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_REUNION","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_REUNION","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_REUNITED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_REUNITED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_REVERED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_REVERED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_RIDDLEMASTER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_RIDDLEMASTER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SACRIFICES_MUST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SACRIFICES_MUST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SAFE_FOR_NOW","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SAFE_FOR_NOW","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SAVE_THE_COW","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SAVE_THE_COW","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SCALES_OF_THE_BEAST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SCALES_OF_THE_BEAST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SCENT_OF_A_KOBOLD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SCENT_OF_A_KOBOLD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SECOND_CHANCE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SECOND_CHANCE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SEEKER_OF_SECRETS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SEEKER_OF_SECRETS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SHADOW_ALLY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SHADOW_ALLY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SHADOW_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SHADOW_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SIEZE_THE_THRONE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SIEZE_THE_THRONE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SILVER_DRAGON_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SILVER_DRAGON_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SISTERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SISTERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SOBERING_NEWS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SOBERING_NEWS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SOLAR_SUPREMACY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SOLAR_SUPREMACY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_SPHERICAL_STRONGHOLD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_SPHERICAL_STRONGHOLD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_STAKED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_STAKED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_STAND_ALONE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_STAND_ALONE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_STONE_TO_FLESH","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_STONE_TO_FLESH","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_STRANGE_BED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_STRANGE_BED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_STRING_CUTTER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_STRING_CUTTER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THATS_EVIL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THATS_EVIL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_BOOK","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_BOOK","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_DEVIL","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_DEVIL","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_END","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_END","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_FIFTH_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_FIFTH_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_FIRST_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_FIRST_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_FORTH_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_FORTH_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_GREAT","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_GREAT","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_HARD_WAY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_HARD_WAY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_HOLY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_HOLY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_KEY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_KEY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_LAST","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_LAST","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_LEGEND","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_LEGEND","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_NETHER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_NETHER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_OG","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_OG","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_PLAYS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_PLAYS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_SECOND_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_SECOND_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_SEVEN_STATUES","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_SEVEN_STATUES","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_STONE_CLERIC","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_STONE_CLERIC","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_THIRD_CHALLENGE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_THIRD_CHALLENGE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THE_WRITTEN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THE_WRITTEN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THIS_BELONGS_IN_A_MUSEUM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THIS_BELONGS_IN_A_MUSEUM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_THOROUGH","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_THOROUGH","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TIAX_COMMANDS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TIAX_COMMANDS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TIME_TO_SLAY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TIME_TO_SLAY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TO_HELL_AND_BACK","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TO_HELL_AND_BACK","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TOOK_A_CHANCE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TOOK_A_CHANCE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TO_THE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TO_THE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TRADE_MUST_FLOW","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TRADE_MUST_FLOW","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TRAPPED_INTO_THE_VOID","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TRAPPED_INTO_THE_VOID","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TRIPLE_CROSS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TRIPLE_CROSS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TRIVIUM","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TRIVIUM","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_TWISTED_VICTORY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_TWISTED_VICTORY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_UNKNOWN_RISKS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_UNKNOWN_RISKS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_UNPETRIFIED","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_UNPETRIFIED","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_UNPOPULAR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_UNPOPULAR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_UNTOUCHABLE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_UNTOUCHABLE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_URGE_TO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_URGE_TO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_USE_YOUR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_USE_YOUR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_VICTORY_IS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_VICTORY_IS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_VILLAIN","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_VILLAIN","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WAND_COLLECTOR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WAND_COLLECTOR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WATER_WATER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WATER_WATER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WELCOME_BROTHER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WELCOME_BROTHER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WELL_DONE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WELL_DONE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WELL_ITS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WELL_ITS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WHIPPED_INTO","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WHIPPED_INTO","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WITCH_SAVIOUR","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WITCH_SAVIOUR","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WITCH_SLAYER","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WITCH_SLAYER","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WORST_BODYGUARD","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WORST_BODYGUARD","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_WORST_DAY","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_WORST_DAY","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_YOU_CHOSE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_YOU_CHOSE","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("ACH_YOUR_FATHERS","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_YOUR_FATHERS","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_INIT","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_A_BATTLE","GLOBAL",1)
   !Global("CAF_A_BATTLE","GLOBAL",1)
 THEN
@@ -9,6 +3995,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ABSOLUTE_POWER","GLOBAL",1)
   !Global("CAF_ABSOLUTE_POWER","GLOBAL",1)
 THEN
@@ -19,6 +4006,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_A_COMPLETE_SET","GLOBAL",1)
   !Global("CAF_A_COMPLETE_SET","GLOBAL",1)
 THEN
@@ -29,6 +4017,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_A_CRITICAL","GLOBAL",1)
   !Global("CAF_A_CRITICAL","GLOBAL",1)
 THEN
@@ -39,6 +4028,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ACROSS_THE_SEA","GLOBAL",1)
   !Global("CAF_ACROSS_THE_SEA","GLOBAL",1)
 THEN
@@ -49,6 +4039,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_A_DARING_ESCAPE","GLOBAL",1)
   !Global("CAF_A_DARING_ESCAPE","GLOBAL",1)
 THEN
@@ -59,6 +4050,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ALL_THE_ALLIES","GLOBAL",1)
   !Global("CAF_ALL_THE_ALLIES","GLOBAL",1)
 THEN
@@ -69,6 +4061,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ALL_THE_ENEMIES","GLOBAL",1)
   !Global("CAF_ALL_THE_ENEMIES","GLOBAL",1)
 THEN
@@ -79,6 +4072,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ALL_THE_OPTIONS","GLOBAL",1)
   !Global("CAF_ALL_THE_OPTIONS","GLOBAL",1)
 THEN
@@ -89,6 +4083,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_A_LONG","GLOBAL",1)
   !Global("CAF_A_LONG","GLOBAL",1)
 THEN
@@ -99,6 +4094,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_AMENDMENTS","GLOBAL",1)
   !Global("CAF_AMENDMENTS","GLOBAL",1)
 THEN
@@ -109,6 +4105,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_AN_ANCIENT_EVIL","GLOBAL",1)
   !Global("CAF_AN_ANCIENT_EVIL","GLOBAL",1)
 THEN
@@ -119,6 +4116,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ANCIENT_POWER","GLOBAL",1)
   !Global("CAF_ANCIENT_POWER","GLOBAL",1)
 THEN
@@ -129,6 +4127,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_APPEAL_TO","GLOBAL",1)
   !Global("CAF_APPEAL_TO","GLOBAL",1)
 THEN
@@ -139,6 +4138,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_A_REUNION","GLOBAL",1)
   !Global("CAF_A_REUNION","GLOBAL",1)
 THEN
@@ -149,6 +4149,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_A_SISTERS","GLOBAL",1)
   !Global("CAF_A_SISTERS","GLOBAL",1)
 THEN
@@ -159,6 +4160,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ATONEMENT","GLOBAL",1)
   !Global("CAF_ATONEMENT","GLOBAL",1)
 THEN
@@ -169,6 +4171,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_A_WORK_OF_ART","GLOBAL",1)
   !Global("CAF_A_WORK_OF_ART","GLOBAL",1)
 THEN
@@ -179,6 +4182,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_BACK_TO_BASICS","GLOBAL",1)
   !Global("CAF_BACK_TO_BASICS","GLOBAL",1)
 THEN
@@ -189,6 +4193,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_BANDITS_BANISHED","GLOBAL",1)
   !Global("CAF_BANDITS_BANISHED","GLOBAL",1)
 THEN
@@ -199,6 +4204,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_BEST_DAY","GLOBAL",1)
   !Global("CAF_BEST_DAY","GLOBAL",1)
 THEN
@@ -209,6 +4215,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_BEST_FRIENDS","GLOBAL",1)
   !Global("CAF_BEST_FRIENDS","GLOBAL",1)
 THEN
@@ -219,6 +4226,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_BLACK_DRAGON_SLAYER","GLOBAL",1)
   !Global("CAF_BLACK_DRAGON_SLAYER","GLOBAL",1)
 THEN
@@ -229,6 +4237,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_BLESSED_BY","GLOBAL",1)
   !Global("CAF_BLESSED_BY","GLOBAL",1)
 THEN
@@ -239,6 +4248,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_BREAKING","GLOBAL",1)
   !Global("CAF_BREAKING","GLOBAL",1)
 THEN
@@ -249,6 +4259,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_CABIN_IN","GLOBAL",1)
   !Global("CAF_CABIN_IN","GLOBAL",1)
 THEN
@@ -259,6 +4270,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_CLOSE_THE_EYE","GLOBAL",1)
   !Global("CAF_CLOSE_THE_EYE","GLOBAL",1)
 THEN
@@ -269,6 +4281,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_COMPLETIONIST","GLOBAL",1)
   !Global("CAF_COMPLETIONIST","GLOBAL",1)
 THEN
@@ -279,6 +4292,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DAMSEL_OUT_OF_DISTRESS","GLOBAL",1)
   !Global("CAF_DAMSEL_OUT_OF_DISTRESS","GLOBAL",1)
 THEN
@@ -289,6 +4303,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DARK_ALLY","GLOBAL",1)
   !Global("CAF_DARK_ALLY","GLOBAL",1)
 THEN
@@ -299,6 +4314,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DARK_PLACES","GLOBAL",1)
   !Global("CAF_DARK_PLACES","GLOBAL",1)
 THEN
@@ -309,6 +4325,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DARKSEER","GLOBAL",1)
   !Global("CAF_DARKSEER","GLOBAL",1)
 THEN
@@ -319,6 +4336,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DEFENDER","GLOBAL",1)
   !Global("CAF_DEFENDER","GLOBAL",1)
 THEN
@@ -329,6 +4347,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DETAILED","GLOBAL",1)
   !Global("CAF_DETAILED","GLOBAL",1)
 THEN
@@ -339,6 +4358,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DIFFUSION","GLOBAL",1)
   !Global("CAF_DIFFUSION","GLOBAL",1)
 THEN
@@ -349,6 +4369,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DIVINE_DOMAIN","GLOBAL",1)
   !Global("CAF_DIVINE_DOMAIN","GLOBAL",1)
 THEN
@@ -359,6 +4380,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DIVINE_PACT","GLOBAL",1)
   !Global("CAF_DIVINE_PACT","GLOBAL",1)
 THEN
@@ -369,6 +4391,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DONT_MIND","GLOBAL",1)
   !Global("CAF_DONT_MIND","GLOBAL",1)
 THEN
@@ -379,6 +4402,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DOUBLE_CROSS","GLOBAL",1)
   !Global("CAF_DOUBLE_CROSS","GLOBAL",1)
 THEN
@@ -389,6 +4413,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DRAGONS_DEMISE","GLOBAL",1)
   !Global("CAF_DRAGONS_DEMISE","GLOBAL",1)
 THEN
@@ -399,6 +4424,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DRAGON_SLAYER","GLOBAL",1)
   !Global("CAF_DRAGON_SLAYER","GLOBAL",1)
 THEN
@@ -409,6 +4435,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_DUMATHOINS","GLOBAL",1)
   !Global("CAF_DUMATHOINS","GLOBAL",1)
 THEN
@@ -419,6 +4446,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ENTERTAINED","GLOBAL",1)
   !Global("CAF_ENTERTAINED","GLOBAL",1)
 THEN
@@ -429,6 +4457,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_EPIC_MAGE","GLOBAL",1)
   !Global("CAF_EPIC_MAGE","GLOBAL",1)
 THEN
@@ -439,6 +4468,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_EPIC_PRIEST","GLOBAL",1)
   !Global("CAF_EPIC_PRIEST","GLOBAL",1)
 THEN
@@ -449,6 +4479,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_EPIC_ROGUE","GLOBAL",1)
   !Global("CAF_EPIC_ROGUE","GLOBAL",1)
 THEN
@@ -459,6 +4490,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_EPIC_WARRIOR","GLOBAL",1)
   !Global("CAF_EPIC_WARRIOR","GLOBAL",1)
 THEN
@@ -469,6 +4501,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_EXPLORER","GLOBAL",1)
   !Global("CAF_EXPLORER","GLOBAL",1)
 THEN
@@ -479,6 +4512,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FAERUNIAN_IDOL","GLOBAL",1)
   !Global("CAF_FAERUNIAN_IDOL","GLOBAL",1)
 THEN
@@ -489,6 +4523,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FAMILY_MATTERS","GLOBAL",1)
   !Global("CAF_FAMILY_MATTERS","GLOBAL",1)
 THEN
@@ -499,6 +4534,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FAMILY_REUNION","GLOBAL",1)
   !Global("CAF_FAMILY_REUNION","GLOBAL",1)
 THEN
@@ -509,6 +4545,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FAMILY_SECRETS","GLOBAL",1)
   !Global("CAF_FAMILY_SECRETS","GLOBAL",1)
 THEN
@@ -519,6 +4556,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FANG_AND_CLAW","GLOBAL",1)
   !Global("CAF_FANG_AND_CLAW","GLOBAL",1)
 THEN
@@ -529,6 +4567,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FAR_OUT","GLOBAL",1)
   !Global("CAF_FAR_OUT","GLOBAL",1)
 THEN
@@ -539,6 +4578,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FELLING_THE_GIANT","GLOBAL",1)
   !Global("CAF_FELLING_THE_GIANT","GLOBAL",1)
 THEN
@@ -549,6 +4589,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FISHERMENS_FOE","GLOBAL",1)
   !Global("CAF_FISHERMENS_FOE","GLOBAL",1)
 THEN
@@ -559,6 +4600,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FISHERMENS_FRIEND","GLOBAL",1)
   !Global("CAF_FISHERMENS_FRIEND","GLOBAL",1)
 THEN
@@ -569,6 +4611,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FLYING","GLOBAL",1)
   !Global("CAF_FLYING","GLOBAL",1)
 THEN
@@ -579,6 +4622,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FORESHADOWING","GLOBAL",1)
   !Global("CAF_FORESHADOWING","GLOBAL",1)
 THEN
@@ -589,6 +4633,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FOREST_FRIEND","GLOBAL",1)
   !Global("CAF_FOREST_FRIEND","GLOBAL",1)
 THEN
@@ -599,6 +4644,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FOUR_ON_ONE","GLOBAL",1)
   !Global("CAF_FOUR_ON_ONE","GLOBAL",1)
 THEN
@@ -609,6 +4655,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FREEDOM","GLOBAL",1)
   !Global("CAF_FREEDOM","GLOBAL",1)
 THEN
@@ -619,6 +4666,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FRIENDLY_FACES","GLOBAL",1)
   !Global("CAF_FRIENDLY_FACES","GLOBAL",1)
 THEN
@@ -629,6 +4677,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FRIEND_OF","GLOBAL",1)
   !Global("CAF_FRIEND_OF","GLOBAL",1)
 THEN
@@ -639,6 +4688,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FRIEND_OF_DARKNESS","GLOBAL",1)
   !Global("CAF_FRIEND_OF_DARKNESS","GLOBAL",1)
 THEN
@@ -649,6 +4699,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FRIENDS_LIKE_THESE","GLOBAL",1)
   !Global("CAF_FRIENDS_LIKE_THESE","GLOBAL",1)
 THEN
@@ -659,6 +4710,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_FURY_OF","GLOBAL",1)
   !Global("CAF_FURY_OF","GLOBAL",1)
 THEN
@@ -669,6 +4721,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_GALLORS_PLOT","GLOBAL",1)
   !Global("CAF_GALLORS_PLOT","GLOBAL",1)
 THEN
@@ -679,6 +4732,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_GET_OUT","GLOBAL",1)
   !Global("CAF_GET_OUT","GLOBAL",1)
 THEN
@@ -689,6 +4743,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_GIVE_THE","GLOBAL",1)
   !Global("CAF_GIVE_THE","GLOBAL",1)
 THEN
@@ -699,6 +4754,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_GODLIKE","GLOBAL",1)
   !Global("CAF_GODLIKE","GLOBAL",1)
 THEN
@@ -709,6 +4765,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_GRANDMASTER","GLOBAL",1)
   !Global("CAF_GRANDMASTER","GLOBAL",1)
 THEN
@@ -719,6 +4776,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_GREEN_DRAGON_SAVIOUR","GLOBAL",1)
   !Global("CAF_GREEN_DRAGON_SAVIOUR","GLOBAL",1)
 THEN
@@ -729,6 +4787,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_GRIM_DEEDS","GLOBAL",1)
   !Global("CAF_GRIM_DEEDS","GLOBAL",1)
 THEN
@@ -739,6 +4798,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_GRUB_DOUBLED","GLOBAL",1)
   !Global("CAF_GRUB_DOUBLED","GLOBAL",1)
 THEN
@@ -749,6 +4809,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_GUILD_TIMES","GLOBAL",1)
   !Global("CAF_GUILD_TIMES","GLOBAL",1)
 THEN
@@ -759,6 +4820,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HARPERS","GLOBAL",1)
   !Global("CAF_HARPERS","GLOBAL",1)
 THEN
@@ -769,6 +4831,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HASTY_RETREAT","GLOBAL",1)
   !Global("CAF_HASTY_RETREAT","GLOBAL",1)
 THEN
@@ -779,6 +4842,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HEART_OF","GLOBAL",1)
   !Global("CAF_HEART_OF","GLOBAL",1)
 THEN
@@ -789,6 +4853,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HEAVY_IS_THE_HEAD","GLOBAL",1)
   !Global("CAF_HEAVY_IS_THE_HEAD","GLOBAL",1)
 THEN
@@ -799,6 +4864,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HELLS_POCKET","GLOBAL",1)
   !Global("CAF_HELLS_POCKET","GLOBAL",1)
 THEN
@@ -809,6 +4875,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HERO","GLOBAL",1)
   !Global("CAF_HERO","GLOBAL",1)
 THEN
@@ -819,6 +4886,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HERO_OF","GLOBAL",1)
   !Global("CAF_HERO_OF","GLOBAL",1)
 THEN
@@ -829,6 +4897,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HES_JUST_MISUNDERSTOOD","GLOBAL",1)
   !Global("CAF_HES_JUST_MISUNDERSTOOD","GLOBAL",1)
 THEN
@@ -839,6 +4908,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HE_STARTED","GLOBAL",1)
   !Global("CAF_HE_STARTED","GLOBAL",1)
 THEN
@@ -849,6 +4919,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HOMECOMING","GLOBAL",1)
   !Global("CAF_HOMECOMING","GLOBAL",1)
 THEN
@@ -859,6 +4930,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_HOME_GROVE","GLOBAL",1)
   !Global("CAF_HOME_GROVE","GLOBAL",1)
 THEN
@@ -869,6 +4941,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_I_DONT","GLOBAL",1)
   !Global("CAF_I_DONT","GLOBAL",1)
 THEN
@@ -879,6 +4952,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_I_DUB","GLOBAL",1)
   !Global("CAF_I_DUB","GLOBAL",1)
 THEN
@@ -889,6 +4963,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ILL_KEEP","GLOBAL",1)
   !Global("CAF_ILL_KEEP","GLOBAL",1)
 THEN
@@ -899,6 +4974,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_IM_A_WIZARD","GLOBAL",1)
   !Global("CAF_IM_A_WIZARD","GLOBAL",1)
 THEN
@@ -909,6 +4985,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_IN_BALDURANS","GLOBAL",1)
   !Global("CAF_IN_BALDURANS","GLOBAL",1)
 THEN
@@ -919,6 +4996,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_INMATES_RUNNING_THE_ASYLUM","GLOBAL",1)
   !Global("CAF_INMATES_RUNNING_THE_ASYLUM","GLOBAL",1)
 THEN
@@ -929,6 +5007,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_INSIDE_JOB","GLOBAL",1)
   !Global("CAF_INSIDE_JOB","GLOBAL",1)
 THEN
@@ -939,6 +5018,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_IN_THE_NAME_OF_THE_FATHER","GLOBAL",1)
   !Global("CAF_IN_THE_NAME_OF_THE_FATHER","GLOBAL",1)
 THEN
@@ -949,6 +5029,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_IT_WASNT_ME","GLOBAL",1)
   !Global("CAF_IT_WASNT_ME","GLOBAL",1)
 THEN
@@ -959,6 +5040,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_JUDGE_JURY_EXECUTIONER","GLOBAL",1)
   !Global("CAF_JUDGE_JURY_EXECUTIONER","GLOBAL",1)
 THEN
@@ -969,6 +5051,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_JUGGERNAUT","GLOBAL",1)
   !Global("CAF_JUGGERNAUT","GLOBAL",1)
 THEN
@@ -979,6 +5062,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_KANAGLYM","GLOBAL",1)
   !Global("CAF_KANAGLYM","GLOBAL",1)
 THEN
@@ -989,6 +5073,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_KNOW_THYSELF","GLOBAL",1)
   !Global("CAF_KNOW_THYSELF","GLOBAL",1)
 THEN
@@ -999,6 +5084,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_LEAVE_NO","GLOBAL",1)
   !Global("CAF_LEAVE_NO","GLOBAL",1)
 THEN
@@ -1009,6 +5095,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_LEGENDARY_RELIC","GLOBAL",1)
   !Global("CAF_LEGENDARY_RELIC","GLOBAL",1)
 THEN
@@ -1019,6 +5106,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_LIGHT_IN_DARKNESS","GLOBAL",1)
   !Global("CAF_LIGHT_IN_DARKNESS","GLOBAL",1)
 THEN
@@ -1029,6 +5117,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_LORD_OF","GLOBAL",1)
   !Global("CAF_LORD_OF","GLOBAL",1)
 THEN
@@ -1039,6 +5128,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_LOREMASTER","GLOBAL",1)
   !Global("CAF_LOREMASTER","GLOBAL",1)
 THEN
@@ -1049,6 +5139,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_LOVERS_REDEMPTION","GLOBAL",1)
   !Global("CAF_LOVERS_REDEMPTION","GLOBAL",1)
 THEN
@@ -1059,6 +5150,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_LOVERS_SACRIFICE","GLOBAL",1)
   !Global("CAF_LOVERS_SACRIFICE","GLOBAL",1)
 THEN
@@ -1069,6 +5161,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_MASTER_THIEF","GLOBAL",1)
   !Global("CAF_MASTER_THIEF","GLOBAL",1)
 THEN
@@ -1079,6 +5172,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_MERCENARY_OF","GLOBAL",1)
   !Global("CAF_MERCENARY_OF","GLOBAL",1)
 THEN
@@ -1089,6 +5183,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_MURDER","GLOBAL",1)
   !Global("CAF_MURDER","GLOBAL",1)
 THEN
@@ -1099,6 +5194,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_NATURE","GLOBAL",1)
   !Global("CAF_NATURE","GLOBAL",1)
 THEN
@@ -1109,6 +5205,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_NEWER","GLOBAL",1)
   !Global("CAF_NEWER","GLOBAL",1)
 THEN
@@ -1119,6 +5216,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_NEW_OWNERSHIP","GLOBAL",1)
   !Global("CAF_NEW_OWNERSHIP","GLOBAL",1)
 THEN
@@ -1129,6 +5227,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_NOBLE_ASSISTANT","GLOBAL",1)
   !Global("CAF_NOBLE_ASSISTANT","GLOBAL",1)
 THEN
@@ -1139,6 +5238,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_NO_CHILD_LEFT_BEHIND","GLOBAL",1)
   !Global("CAF_NO_CHILD_LEFT_BEHIND","GLOBAL",1)
 THEN
@@ -1149,6 +5249,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_NOT_THE","GLOBAL",1)
   !Global("CAF_NOT_THE","GLOBAL",1)
 THEN
@@ -1159,6 +5260,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_OATHBREAKER","GLOBAL",1)
   !Global("CAF_OATHBREAKER","GLOBAL",1)
 THEN
@@ -1169,6 +5271,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ONLY_MOSTLY_DEAD","GLOBAL",1)
   !Global("CAF_ONLY_MOSTLY_DEAD","GLOBAL",1)
 THEN
@@ -1179,6 +5282,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ON_MY_OWN","GLOBAL",1)
   !Global("CAF_ON_MY_OWN","GLOBAL",1)
 THEN
@@ -1189,6 +5293,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ON_MY_OWN_AGAIN","GLOBAL",1)
   !Global("CAF_ON_MY_OWN_AGAIN","GLOBAL",1)
 THEN
@@ -1199,6 +5304,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ON_THE_TRAIL","GLOBAL",1)
   !Global("CAF_ON_THE_TRAIL","GLOBAL",1)
 THEN
@@ -1209,6 +5315,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_ORDERLY_SURROUNDINGS","GLOBAL",1)
   !Global("CAF_ORDERLY_SURROUNDINGS","GLOBAL",1)
 THEN
@@ -1219,6 +5326,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_PAINFUL","GLOBAL",1)
   !Global("CAF_PAINFUL","GLOBAL",1)
 THEN
@@ -1229,6 +5337,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_PEACE_AT_LAST","GLOBAL",1)
   !Global("CAF_PEACE_AT_LAST","GLOBAL",1)
 THEN
@@ -1239,6 +5348,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_PHILISTINE","GLOBAL",1)
   !Global("CAF_PHILISTINE","GLOBAL",1)
 THEN
@@ -1249,6 +5359,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_PICKING_SIDES","GLOBAL",1)
   !Global("CAF_PICKING_SIDES","GLOBAL",1)
 THEN
@@ -1259,6 +5370,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_PLANEHOPPER","GLOBAL",1)
   !Global("CAF_PLANEHOPPER","GLOBAL",1)
 THEN
@@ -1269,6 +5381,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_PROUD_OF_YOURSELF","GLOBAL",1)
   !Global("CAF_PROUD_OF_YOURSELF","GLOBAL",1)
 THEN
@@ -1279,6 +5392,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_RED_DRAGON_SLAYER","GLOBAL",1)
   !Global("CAF_RED_DRAGON_SLAYER","GLOBAL",1)
 THEN
@@ -1289,6 +5403,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_REMOTE_CONTROL","GLOBAL",1)
   !Global("CAF_REMOTE_CONTROL","GLOBAL",1)
 THEN
@@ -1299,6 +5414,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_RESTORED","GLOBAL",1)
   !Global("CAF_RESTORED","GLOBAL",1)
 THEN
@@ -1309,6 +5425,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_RETURN_TO_THE_SURFACE","GLOBAL",1)
   !Global("CAF_RETURN_TO_THE_SURFACE","GLOBAL",1)
 THEN
@@ -1319,6 +5436,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_REUNION","GLOBAL",1)
   !Global("CAF_REUNION","GLOBAL",1)
 THEN
@@ -1329,6 +5447,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_REUNITED","GLOBAL",1)
   !Global("CAF_REUNITED","GLOBAL",1)
 THEN
@@ -1339,6 +5458,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_REVERED","GLOBAL",1)
   !Global("CAF_REVERED","GLOBAL",1)
 THEN
@@ -1349,6 +5469,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_RIDDLEMASTER","GLOBAL",1)
   !Global("CAF_RIDDLEMASTER","GLOBAL",1)
 THEN
@@ -1359,6 +5480,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SACRIFICES_MUST","GLOBAL",1)
   !Global("CAF_SACRIFICES_MUST","GLOBAL",1)
 THEN
@@ -1369,6 +5491,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SAFE_FOR_NOW","GLOBAL",1)
   !Global("CAF_SAFE_FOR_NOW","GLOBAL",1)
 THEN
@@ -1379,6 +5502,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SAVE_THE_COW","GLOBAL",1)
   !Global("CAF_SAVE_THE_COW","GLOBAL",1)
 THEN
@@ -1389,6 +5513,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SCALES_OF_THE_BEAST","GLOBAL",1)
   !Global("CAF_SCALES_OF_THE_BEAST","GLOBAL",1)
 THEN
@@ -1399,6 +5524,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SCENT_OF_A_KOBOLD","GLOBAL",1)
   !Global("CAF_SCENT_OF_A_KOBOLD","GLOBAL",1)
 THEN
@@ -1409,6 +5535,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SECOND_CHANCE","GLOBAL",1)
   !Global("CAF_SECOND_CHANCE","GLOBAL",1)
 THEN
@@ -1419,6 +5546,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SEEKER_OF_SECRETS","GLOBAL",1)
   !Global("CAF_SEEKER_OF_SECRETS","GLOBAL",1)
 THEN
@@ -1429,6 +5557,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SHADOW_ALLY","GLOBAL",1)
   !Global("CAF_SHADOW_ALLY","GLOBAL",1)
 THEN
@@ -1439,6 +5568,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SHADOW_DRAGON_SLAYER","GLOBAL",1)
   !Global("CAF_SHADOW_DRAGON_SLAYER","GLOBAL",1)
 THEN
@@ -1449,6 +5579,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SIEZE_THE_THRONE","GLOBAL",1)
   !Global("CAF_SIEZE_THE_THRONE","GLOBAL",1)
 THEN
@@ -1459,6 +5590,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SILVER_DRAGON_SLAYER","GLOBAL",1)
   !Global("CAF_SILVER_DRAGON_SLAYER","GLOBAL",1)
 THEN
@@ -1469,6 +5601,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SISTERS","GLOBAL",1)
   !Global("CAF_SISTERS","GLOBAL",1)
 THEN
@@ -1479,6 +5612,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SOBERING_NEWS","GLOBAL",1)
   !Global("CAF_SOBERING_NEWS","GLOBAL",1)
 THEN
@@ -1489,6 +5623,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SOLAR_SUPREMACY","GLOBAL",1)
   !Global("CAF_SOLAR_SUPREMACY","GLOBAL",1)
 THEN
@@ -1499,6 +5634,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_SPHERICAL_STRONGHOLD","GLOBAL",1)
   !Global("CAF_SPHERICAL_STRONGHOLD","GLOBAL",1)
 THEN
@@ -1509,6 +5645,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_STAKED","GLOBAL",1)
   !Global("CAF_STAKED","GLOBAL",1)
 THEN
@@ -1519,6 +5656,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_STAND_ALONE","GLOBAL",1)
   !Global("CAF_STAND_ALONE","GLOBAL",1)
 THEN
@@ -1529,6 +5667,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_STONE_TO_FLESH","GLOBAL",1)
   !Global("CAF_STONE_TO_FLESH","GLOBAL",1)
 THEN
@@ -1539,6 +5678,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_STRANGE_BED","GLOBAL",1)
   !Global("CAF_STRANGE_BED","GLOBAL",1)
 THEN
@@ -1549,6 +5689,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_STRING_CUTTER","GLOBAL",1)
   !Global("CAF_STRING_CUTTER","GLOBAL",1)
 THEN
@@ -1559,6 +5700,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THATS_EVIL","GLOBAL",1)
   !Global("CAF_THATS_EVIL","GLOBAL",1)
 THEN
@@ -1569,6 +5711,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_BOOK","GLOBAL",1)
   !Global("CAF_THE_BOOK","GLOBAL",1)
 THEN
@@ -1579,6 +5722,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_DEVIL","GLOBAL",1)
   !Global("CAF_THE_DEVIL","GLOBAL",1)
 THEN
@@ -1589,6 +5733,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_END","GLOBAL",1)
   !Global("CAF_THE_END","GLOBAL",1)
 THEN
@@ -1599,6 +5744,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_FIFTH_CHALLENGE","GLOBAL",1)
   !Global("CAF_THE_FIFTH_CHALLENGE","GLOBAL",1)
 THEN
@@ -1609,6 +5755,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_FIRST_CHALLENGE","GLOBAL",1)
   !Global("CAF_THE_FIRST_CHALLENGE","GLOBAL",1)
 THEN
@@ -1619,6 +5766,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_FORTH_CHALLENGE","GLOBAL",1)
   !Global("CAF_THE_FORTH_CHALLENGE","GLOBAL",1)
 THEN
@@ -1629,6 +5777,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_GREAT","GLOBAL",1)
   !Global("CAF_THE_GREAT","GLOBAL",1)
 THEN
@@ -1639,6 +5788,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_HARD_WAY","GLOBAL",1)
   !Global("CAF_THE_HARD_WAY","GLOBAL",1)
 THEN
@@ -1649,6 +5799,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_HOLY","GLOBAL",1)
   !Global("CAF_THE_HOLY","GLOBAL",1)
 THEN
@@ -1659,6 +5810,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_KEY","GLOBAL",1)
   !Global("CAF_THE_KEY","GLOBAL",1)
 THEN
@@ -1669,6 +5821,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_LAST","GLOBAL",1)
   !Global("CAF_THE_LAST","GLOBAL",1)
 THEN
@@ -1679,6 +5832,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_LEGEND","GLOBAL",1)
   !Global("CAF_THE_LEGEND","GLOBAL",1)
 THEN
@@ -1689,6 +5843,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_NETHER","GLOBAL",1)
   !Global("CAF_THE_NETHER","GLOBAL",1)
 THEN
@@ -1699,6 +5854,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_OG","GLOBAL",1)
   !Global("CAF_THE_OG","GLOBAL",1)
 THEN
@@ -1709,6 +5865,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_PLAYS","GLOBAL",1)
   !Global("CAF_THE_PLAYS","GLOBAL",1)
 THEN
@@ -1719,6 +5876,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_SECOND_CHALLENGE","GLOBAL",1)
   !Global("CAF_THE_SECOND_CHALLENGE","GLOBAL",1)
 THEN
@@ -1729,6 +5887,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_SEVEN_STATUES","GLOBAL",1)
   !Global("CAF_THE_SEVEN_STATUES","GLOBAL",1)
 THEN
@@ -1739,6 +5898,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_STONE_CLERIC","GLOBAL",1)
   !Global("CAF_THE_STONE_CLERIC","GLOBAL",1)
 THEN
@@ -1749,6 +5909,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_THIRD_CHALLENGE","GLOBAL",1)
   !Global("CAF_THE_THIRD_CHALLENGE","GLOBAL",1)
 THEN
@@ -1759,6 +5920,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THE_WRITTEN","GLOBAL",1)
   !Global("CAF_THE_WRITTEN","GLOBAL",1)
 THEN
@@ -1769,6 +5931,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THIS_BELONGS_IN_A_MUSEUM","GLOBAL",1)
   !Global("CAF_THIS_BELONGS_IN_A_MUSEUM","GLOBAL",1)
 THEN
@@ -1779,6 +5942,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_THOROUGH","GLOBAL",1)
   !Global("CAF_THOROUGH","GLOBAL",1)
 THEN
@@ -1789,6 +5953,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TIAX_COMMANDS","GLOBAL",1)
   !Global("CAF_TIAX_COMMANDS","GLOBAL",1)
 THEN
@@ -1799,6 +5964,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TIME_TO_SLAY","GLOBAL",1)
   !Global("CAF_TIME_TO_SLAY","GLOBAL",1)
 THEN
@@ -1809,6 +5975,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TO_HELL_AND_BACK","GLOBAL",1)
   !Global("CAF_TO_HELL_AND_BACK","GLOBAL",1)
 THEN
@@ -1819,6 +5986,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TOOK_A_CHANCE","GLOBAL",1)
   !Global("CAF_TOOK_A_CHANCE","GLOBAL",1)
 THEN
@@ -1829,6 +5997,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TO_THE","GLOBAL",1)
   !Global("CAF_TO_THE","GLOBAL",1)
 THEN
@@ -1839,6 +6008,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TRADE_MUST_FLOW","GLOBAL",1)
   !Global("CAF_TRADE_MUST_FLOW","GLOBAL",1)
 THEN
@@ -1849,6 +6019,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TRAPPED_INTO_THE_VOID","GLOBAL",1)
   !Global("CAF_TRAPPED_INTO_THE_VOID","GLOBAL",1)
 THEN
@@ -1859,6 +6030,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TRIPLE_CROSS","GLOBAL",1)
   !Global("CAF_TRIPLE_CROSS","GLOBAL",1)
 THEN
@@ -1869,6 +6041,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TRIVIUM","GLOBAL",1)
   !Global("CAF_TRIVIUM","GLOBAL",1)
 THEN
@@ -1879,6 +6052,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_TWISTED_VICTORY","GLOBAL",1)
   !Global("CAF_TWISTED_VICTORY","GLOBAL",1)
 THEN
@@ -1889,6 +6063,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_UNKNOWN_RISKS","GLOBAL",1)
   !Global("CAF_UNKNOWN_RISKS","GLOBAL",1)
 THEN
@@ -1899,6 +6074,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_UNPETRIFIED","GLOBAL",1)
   !Global("CAF_UNPETRIFIED","GLOBAL",1)
 THEN
@@ -1909,6 +6085,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_UNPOPULAR","GLOBAL",1)
   !Global("CAF_UNPOPULAR","GLOBAL",1)
 THEN
@@ -1919,6 +6096,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_UNTOUCHABLE","GLOBAL",1)
   !Global("CAF_UNTOUCHABLE","GLOBAL",1)
 THEN
@@ -1929,6 +6107,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_URGE_TO","GLOBAL",1)
   !Global("CAF_URGE_TO","GLOBAL",1)
 THEN
@@ -1939,6 +6118,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_USE_YOUR","GLOBAL",1)
   !Global("CAF_USE_YOUR","GLOBAL",1)
 THEN
@@ -1949,6 +6129,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_VICTORY_IS","GLOBAL",1)
   !Global("CAF_VICTORY_IS","GLOBAL",1)
 THEN
@@ -1959,6 +6140,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_VILLAIN","GLOBAL",1)
   !Global("CAF_VILLAIN","GLOBAL",1)
 THEN
@@ -1969,6 +6151,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WAND_COLLECTOR","GLOBAL",1)
   !Global("CAF_WAND_COLLECTOR","GLOBAL",1)
 THEN
@@ -1979,6 +6162,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WATER_WATER","GLOBAL",1)
   !Global("CAF_WATER_WATER","GLOBAL",1)
 THEN
@@ -1989,6 +6173,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WELCOME_BROTHER","GLOBAL",1)
   !Global("CAF_WELCOME_BROTHER","GLOBAL",1)
 THEN
@@ -1999,6 +6184,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WELL_DONE","GLOBAL",1)
   !Global("CAF_WELL_DONE","GLOBAL",1)
 THEN
@@ -2009,6 +6195,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WELL_ITS","GLOBAL",1)
   !Global("CAF_WELL_ITS","GLOBAL",1)
 THEN
@@ -2019,6 +6206,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WHIPPED_INTO","GLOBAL",1)
   !Global("CAF_WHIPPED_INTO","GLOBAL",1)
 THEN
@@ -2029,6 +6217,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WITCH_SAVIOUR","GLOBAL",1)
   !Global("CAF_WITCH_SAVIOUR","GLOBAL",1)
 THEN
@@ -2039,6 +6228,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WITCH_SLAYER","GLOBAL",1)
   !Global("CAF_WITCH_SLAYER","GLOBAL",1)
 THEN
@@ -2049,6 +6239,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WORST_BODYGUARD","GLOBAL",1)
   !Global("CAF_WORST_BODYGUARD","GLOBAL",1)
 THEN
@@ -2059,6 +6250,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_WORST_DAY","GLOBAL",1)
   !Global("CAF_WORST_DAY","GLOBAL",1)
 THEN
@@ -2069,6 +6261,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_YOU_CHOSE","GLOBAL",1)
   !Global("CAF_YOU_CHOSE","GLOBAL",1)
 THEN
@@ -2079,6 +6272,7 @@ THEN
 END
 
 IF
+  Global("CAF_INIT","GLOBAL",1)
   Global("ACH_YOUR_FATHERS","GLOBAL",1)
   !Global("CAF_YOUR_FATHERS","GLOBAL",1)
 THEN

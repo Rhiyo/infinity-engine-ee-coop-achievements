@@ -1,11 +1,29 @@
 BACKUP ~weidu_external/backup/coopach_bg~
 AUTHOR ~https://github.com/Rhiyo~
-VERSION ~v1.0~
+VERSION ~v0.0.2~
 
 BEGIN ~Co-op achievements for every player~
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~achievem.bcs~ ~This mod needs an Enhanced Edition game with Steam achievements.~
 
 // Add a re-announce block for every achievement variable to the top of the
 // game's own achievement script, so it works with whatever version is
-// installed (BG:EE, Siege of Dragonspear, BG2:EE, EET) and with other mods.
-EXTEND_TOP ~achievem.bcs~ ~coopach_bg/achievem_top.baf~
+// installed and with other mods.
+ACTION_IF GAME_IS ~iwdee~ BEGIN
+  EXTEND_TOP ~achievem.bcs~ ~coopach_bg/achievem_top_iwd.baf~
+
+  // The game-completion achievements are set in the same script pass that
+  // starts the ending, so also repeat each of those SetGlobals in place:
+  // joined games unlock before the cutscene, even if the players quit after
+  // the credits.
+  COPY_EXISTING ~ar1105.bcs~ ~override~
+    DECOMPILE_AND_PATCH BEGIN
+      REPLACE_TEXTUALLY ~SetGlobal("\(BD_ACH_[0-9]+\)","GLOBAL",1)~
+        ~SetGlobal("\1","GLOBAL",1)
+SetGlobal("\1","GLOBAL",1)
+SetGlobal("\1","GLOBAL",1)~
+    END
+  BUT_ONLY
+END ELSE BEGIN
+  // Baldur's Gate: EE, Siege of Dragonspear, Baldur's Gate II: EE, EET
+  EXTEND_TOP ~achievem.bcs~ ~coopach_bg/achievem_top.baf~
+END

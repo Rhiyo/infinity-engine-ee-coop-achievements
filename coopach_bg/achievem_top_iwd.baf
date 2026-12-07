@@ -1,0 +1,1513 @@
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_001","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_001","GLOBAL",1)
+    SetGlobal("BD_ACH_001","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_002","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_002","GLOBAL",1)
+    SetGlobal("BD_ACH_002","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_003","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_003","GLOBAL",1)
+    SetGlobal("BD_ACH_003","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_004","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_004","GLOBAL",1)
+    SetGlobal("BD_ACH_004","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_005","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_005","GLOBAL",1)
+    SetGlobal("BD_ACH_005","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_006","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_006","GLOBAL",1)
+    SetGlobal("BD_ACH_006","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_007","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_007","GLOBAL",1)
+    SetGlobal("BD_ACH_007","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_008","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_008","GLOBAL",1)
+    SetGlobal("BD_ACH_008","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_009","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_009","GLOBAL",1)
+    SetGlobal("BD_ACH_009","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_010","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_010","GLOBAL",1)
+    SetGlobal("BD_ACH_010","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_011","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_011","GLOBAL",1)
+    SetGlobal("BD_ACH_011","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_012","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_012","GLOBAL",1)
+    SetGlobal("BD_ACH_012","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_013","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_013","GLOBAL",1)
+    SetGlobal("BD_ACH_013","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_014","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_014","GLOBAL",1)
+    SetGlobal("BD_ACH_014","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_015","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_015","GLOBAL",1)
+    SetGlobal("BD_ACH_015","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_016","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_016","GLOBAL",1)
+    SetGlobal("BD_ACH_016","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_017","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_017","GLOBAL",1)
+    SetGlobal("BD_ACH_017","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_018","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_018","GLOBAL",1)
+    SetGlobal("BD_ACH_018","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_019","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_019","GLOBAL",1)
+    SetGlobal("BD_ACH_019","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_020","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_020","GLOBAL",1)
+    SetGlobal("BD_ACH_020","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_021","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_021","GLOBAL",1)
+    SetGlobal("BD_ACH_021","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_022","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_022","GLOBAL",1)
+    SetGlobal("BD_ACH_022","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_023","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_023","GLOBAL",1)
+    SetGlobal("BD_ACH_023","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_024","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_024","GLOBAL",1)
+    SetGlobal("BD_ACH_024","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_025","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_025","GLOBAL",1)
+    SetGlobal("BD_ACH_025","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_026","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_026","GLOBAL",1)
+    SetGlobal("BD_ACH_026","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_027","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_027","GLOBAL",1)
+    SetGlobal("BD_ACH_027","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_028","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_028","GLOBAL",1)
+    SetGlobal("BD_ACH_028","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_029","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_029","GLOBAL",1)
+    SetGlobal("BD_ACH_029","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_030","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_030","GLOBAL",1)
+    SetGlobal("BD_ACH_030","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_031","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_031","GLOBAL",1)
+    SetGlobal("BD_ACH_031","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_032","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_032","GLOBAL",1)
+    SetGlobal("BD_ACH_032","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_033","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_033","GLOBAL",1)
+    SetGlobal("BD_ACH_033","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_034","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_034","GLOBAL",1)
+    SetGlobal("BD_ACH_034","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_035","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_035","GLOBAL",1)
+    SetGlobal("BD_ACH_035","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_036","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_036","GLOBAL",1)
+    SetGlobal("BD_ACH_036","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_037","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_037","GLOBAL",1)
+    SetGlobal("BD_ACH_037","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_038","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_038","GLOBAL",1)
+    SetGlobal("BD_ACH_038","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_039","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_039","GLOBAL",1)
+    SetGlobal("BD_ACH_039","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_040","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_040","GLOBAL",1)
+    SetGlobal("BD_ACH_040","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_041","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_041","GLOBAL",1)
+    SetGlobal("BD_ACH_041","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_042","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_042","GLOBAL",1)
+    SetGlobal("BD_ACH_042","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_043","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_043","GLOBAL",1)
+    SetGlobal("BD_ACH_043","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_044","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_044","GLOBAL",1)
+    SetGlobal("BD_ACH_044","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_045","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_045","GLOBAL",1)
+    SetGlobal("BD_ACH_045","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_046","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_046","GLOBAL",1)
+    SetGlobal("BD_ACH_046","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_047","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_047","GLOBAL",1)
+    SetGlobal("BD_ACH_047","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_048","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_048","GLOBAL",1)
+    SetGlobal("BD_ACH_048","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_049","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_049","GLOBAL",1)
+    SetGlobal("BD_ACH_049","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+  Global("BD_ACH_050","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("BD_ACH_050","GLOBAL",1)
+    SetGlobal("BD_ACH_050","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_REANNOUNCE","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_REANNOUNCE","GLOBAL",0)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_001","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_001","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_002","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_002","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_003","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_003","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_004","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_004","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_005","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_005","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_006","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_006","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_007","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_007","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_008","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_008","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_009","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_009","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_010","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_010","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_011","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_011","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_012","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_012","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_013","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_013","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_014","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_014","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_015","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_015","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_016","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_016","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_017","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_017","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_018","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_018","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_019","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_019","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_020","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_020","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_021","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_021","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_022","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_022","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_023","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_023","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_024","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_024","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_025","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_025","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_026","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_026","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_027","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_027","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_028","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_028","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_029","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_029","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_030","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_030","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_031","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_031","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_032","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_032","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_033","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_033","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_034","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_034","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_035","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_035","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_036","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_036","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_037","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_037","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_038","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_038","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_039","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_039","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_040","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_040","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_041","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_041","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_042","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_042","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_043","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_043","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_044","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_044","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_045","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_045","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_046","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_046","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_047","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_047","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_048","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_048","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_049","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_049","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+  Global("BD_ACH_050","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_050","GLOBAL",1)
+    Continue()
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",0)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_INIT","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_001","GLOBAL",1)
+  !Global("CAF_BD_001","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_001","GLOBAL",1)
+    SetGlobal("BD_ACH_001","GLOBAL",1)
+    SetGlobal("BD_ACH_001","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_002","GLOBAL",1)
+  !Global("CAF_BD_002","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_002","GLOBAL",1)
+    SetGlobal("BD_ACH_002","GLOBAL",1)
+    SetGlobal("BD_ACH_002","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_003","GLOBAL",1)
+  !Global("CAF_BD_003","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_003","GLOBAL",1)
+    SetGlobal("BD_ACH_003","GLOBAL",1)
+    SetGlobal("BD_ACH_003","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_004","GLOBAL",1)
+  !Global("CAF_BD_004","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_004","GLOBAL",1)
+    SetGlobal("BD_ACH_004","GLOBAL",1)
+    SetGlobal("BD_ACH_004","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_005","GLOBAL",1)
+  !Global("CAF_BD_005","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_005","GLOBAL",1)
+    SetGlobal("BD_ACH_005","GLOBAL",1)
+    SetGlobal("BD_ACH_005","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_006","GLOBAL",1)
+  !Global("CAF_BD_006","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_006","GLOBAL",1)
+    SetGlobal("BD_ACH_006","GLOBAL",1)
+    SetGlobal("BD_ACH_006","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_007","GLOBAL",1)
+  !Global("CAF_BD_007","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_007","GLOBAL",1)
+    SetGlobal("BD_ACH_007","GLOBAL",1)
+    SetGlobal("BD_ACH_007","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_008","GLOBAL",1)
+  !Global("CAF_BD_008","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_008","GLOBAL",1)
+    SetGlobal("BD_ACH_008","GLOBAL",1)
+    SetGlobal("BD_ACH_008","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_009","GLOBAL",1)
+  !Global("CAF_BD_009","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_009","GLOBAL",1)
+    SetGlobal("BD_ACH_009","GLOBAL",1)
+    SetGlobal("BD_ACH_009","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_010","GLOBAL",1)
+  !Global("CAF_BD_010","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_010","GLOBAL",1)
+    SetGlobal("BD_ACH_010","GLOBAL",1)
+    SetGlobal("BD_ACH_010","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_011","GLOBAL",1)
+  !Global("CAF_BD_011","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_011","GLOBAL",1)
+    SetGlobal("BD_ACH_011","GLOBAL",1)
+    SetGlobal("BD_ACH_011","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_012","GLOBAL",1)
+  !Global("CAF_BD_012","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_012","GLOBAL",1)
+    SetGlobal("BD_ACH_012","GLOBAL",1)
+    SetGlobal("BD_ACH_012","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_013","GLOBAL",1)
+  !Global("CAF_BD_013","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_013","GLOBAL",1)
+    SetGlobal("BD_ACH_013","GLOBAL",1)
+    SetGlobal("BD_ACH_013","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_014","GLOBAL",1)
+  !Global("CAF_BD_014","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_014","GLOBAL",1)
+    SetGlobal("BD_ACH_014","GLOBAL",1)
+    SetGlobal("BD_ACH_014","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_015","GLOBAL",1)
+  !Global("CAF_BD_015","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_015","GLOBAL",1)
+    SetGlobal("BD_ACH_015","GLOBAL",1)
+    SetGlobal("BD_ACH_015","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_016","GLOBAL",1)
+  !Global("CAF_BD_016","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_016","GLOBAL",1)
+    SetGlobal("BD_ACH_016","GLOBAL",1)
+    SetGlobal("BD_ACH_016","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_017","GLOBAL",1)
+  !Global("CAF_BD_017","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_017","GLOBAL",1)
+    SetGlobal("BD_ACH_017","GLOBAL",1)
+    SetGlobal("BD_ACH_017","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_018","GLOBAL",1)
+  !Global("CAF_BD_018","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_018","GLOBAL",1)
+    SetGlobal("BD_ACH_018","GLOBAL",1)
+    SetGlobal("BD_ACH_018","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_019","GLOBAL",1)
+  !Global("CAF_BD_019","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_019","GLOBAL",1)
+    SetGlobal("BD_ACH_019","GLOBAL",1)
+    SetGlobal("BD_ACH_019","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_020","GLOBAL",1)
+  !Global("CAF_BD_020","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_020","GLOBAL",1)
+    SetGlobal("BD_ACH_020","GLOBAL",1)
+    SetGlobal("BD_ACH_020","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_021","GLOBAL",1)
+  !Global("CAF_BD_021","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_021","GLOBAL",1)
+    SetGlobal("BD_ACH_021","GLOBAL",1)
+    SetGlobal("BD_ACH_021","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_022","GLOBAL",1)
+  !Global("CAF_BD_022","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_022","GLOBAL",1)
+    SetGlobal("BD_ACH_022","GLOBAL",1)
+    SetGlobal("BD_ACH_022","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_023","GLOBAL",1)
+  !Global("CAF_BD_023","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_023","GLOBAL",1)
+    SetGlobal("BD_ACH_023","GLOBAL",1)
+    SetGlobal("BD_ACH_023","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_024","GLOBAL",1)
+  !Global("CAF_BD_024","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_024","GLOBAL",1)
+    SetGlobal("BD_ACH_024","GLOBAL",1)
+    SetGlobal("BD_ACH_024","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_025","GLOBAL",1)
+  !Global("CAF_BD_025","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_025","GLOBAL",1)
+    SetGlobal("BD_ACH_025","GLOBAL",1)
+    SetGlobal("BD_ACH_025","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_026","GLOBAL",1)
+  !Global("CAF_BD_026","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_026","GLOBAL",1)
+    SetGlobal("BD_ACH_026","GLOBAL",1)
+    SetGlobal("BD_ACH_026","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_027","GLOBAL",1)
+  !Global("CAF_BD_027","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_027","GLOBAL",1)
+    SetGlobal("BD_ACH_027","GLOBAL",1)
+    SetGlobal("BD_ACH_027","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_028","GLOBAL",1)
+  !Global("CAF_BD_028","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_028","GLOBAL",1)
+    SetGlobal("BD_ACH_028","GLOBAL",1)
+    SetGlobal("BD_ACH_028","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_029","GLOBAL",1)
+  !Global("CAF_BD_029","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_029","GLOBAL",1)
+    SetGlobal("BD_ACH_029","GLOBAL",1)
+    SetGlobal("BD_ACH_029","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_030","GLOBAL",1)
+  !Global("CAF_BD_030","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_030","GLOBAL",1)
+    SetGlobal("BD_ACH_030","GLOBAL",1)
+    SetGlobal("BD_ACH_030","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_031","GLOBAL",1)
+  !Global("CAF_BD_031","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_031","GLOBAL",1)
+    SetGlobal("BD_ACH_031","GLOBAL",1)
+    SetGlobal("BD_ACH_031","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_032","GLOBAL",1)
+  !Global("CAF_BD_032","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_032","GLOBAL",1)
+    SetGlobal("BD_ACH_032","GLOBAL",1)
+    SetGlobal("BD_ACH_032","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_033","GLOBAL",1)
+  !Global("CAF_BD_033","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_033","GLOBAL",1)
+    SetGlobal("BD_ACH_033","GLOBAL",1)
+    SetGlobal("BD_ACH_033","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_034","GLOBAL",1)
+  !Global("CAF_BD_034","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_034","GLOBAL",1)
+    SetGlobal("BD_ACH_034","GLOBAL",1)
+    SetGlobal("BD_ACH_034","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_035","GLOBAL",1)
+  !Global("CAF_BD_035","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_035","GLOBAL",1)
+    SetGlobal("BD_ACH_035","GLOBAL",1)
+    SetGlobal("BD_ACH_035","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_036","GLOBAL",1)
+  !Global("CAF_BD_036","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_036","GLOBAL",1)
+    SetGlobal("BD_ACH_036","GLOBAL",1)
+    SetGlobal("BD_ACH_036","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_037","GLOBAL",1)
+  !Global("CAF_BD_037","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_037","GLOBAL",1)
+    SetGlobal("BD_ACH_037","GLOBAL",1)
+    SetGlobal("BD_ACH_037","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_038","GLOBAL",1)
+  !Global("CAF_BD_038","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_038","GLOBAL",1)
+    SetGlobal("BD_ACH_038","GLOBAL",1)
+    SetGlobal("BD_ACH_038","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_039","GLOBAL",1)
+  !Global("CAF_BD_039","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_039","GLOBAL",1)
+    SetGlobal("BD_ACH_039","GLOBAL",1)
+    SetGlobal("BD_ACH_039","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_040","GLOBAL",1)
+  !Global("CAF_BD_040","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_040","GLOBAL",1)
+    SetGlobal("BD_ACH_040","GLOBAL",1)
+    SetGlobal("BD_ACH_040","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_041","GLOBAL",1)
+  !Global("CAF_BD_041","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_041","GLOBAL",1)
+    SetGlobal("BD_ACH_041","GLOBAL",1)
+    SetGlobal("BD_ACH_041","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_042","GLOBAL",1)
+  !Global("CAF_BD_042","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_042","GLOBAL",1)
+    SetGlobal("BD_ACH_042","GLOBAL",1)
+    SetGlobal("BD_ACH_042","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_043","GLOBAL",1)
+  !Global("CAF_BD_043","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_043","GLOBAL",1)
+    SetGlobal("BD_ACH_043","GLOBAL",1)
+    SetGlobal("BD_ACH_043","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_044","GLOBAL",1)
+  !Global("CAF_BD_044","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_044","GLOBAL",1)
+    SetGlobal("BD_ACH_044","GLOBAL",1)
+    SetGlobal("BD_ACH_044","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_045","GLOBAL",1)
+  !Global("CAF_BD_045","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_045","GLOBAL",1)
+    SetGlobal("BD_ACH_045","GLOBAL",1)
+    SetGlobal("BD_ACH_045","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_046","GLOBAL",1)
+  !Global("CAF_BD_046","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_046","GLOBAL",1)
+    SetGlobal("BD_ACH_046","GLOBAL",1)
+    SetGlobal("BD_ACH_046","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_047","GLOBAL",1)
+  !Global("CAF_BD_047","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_047","GLOBAL",1)
+    SetGlobal("BD_ACH_047","GLOBAL",1)
+    SetGlobal("BD_ACH_047","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_048","GLOBAL",1)
+  !Global("CAF_BD_048","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_048","GLOBAL",1)
+    SetGlobal("BD_ACH_048","GLOBAL",1)
+    SetGlobal("BD_ACH_048","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_049","GLOBAL",1)
+  !Global("CAF_BD_049","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_049","GLOBAL",1)
+    SetGlobal("BD_ACH_049","GLOBAL",1)
+    SetGlobal("BD_ACH_049","GLOBAL",1)
+END
+
+IF
+  Global("CAF_INIT","GLOBAL",1)
+  Global("BD_ACH_050","GLOBAL",1)
+  !Global("CAF_BD_050","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("CAF_BD_050","GLOBAL",1)
+    SetGlobal("BD_ACH_050","GLOBAL",1)
+    SetGlobal("BD_ACH_050","GLOBAL",1)
+END
