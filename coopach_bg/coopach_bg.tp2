@@ -1,8 +1,9 @@
 BACKUP ~weidu_external/backup/coopach_bg~
 AUTHOR ~https://github.com/Rhiyo~
-VERSION ~v0.0.2~
+VERSION ~v0.0.3~
 
 BEGIN ~Co-op achievements for every player~
+LABEL ~Rhiyo-coopach_bg-main~
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~achievem.bcs~ ~This mod needs an Enhanced Edition game with Steam achievements.~
 
 // Add a re-announce block for every achievement variable to the top of the

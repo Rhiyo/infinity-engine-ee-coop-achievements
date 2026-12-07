@@ -43,6 +43,9 @@ this mod's 0.0.1 with the simple install, it's fine to overwrite.)
    `setup-coopach_bg.exe` (just `setup-coopach_bg` on Linux and macOS).
 3. Run it and choose **Install**.
 
+**Project Infinity:** extract the WeiDU zip into your Project Infinity mods folder; it shows up as *Co-op
+Achievements for Every Player*. The simple zips don't work with mod managers.
+
 WeiDU adds the mod's blocks to whatever `ACHIEVEM.BCS` your game currently has, so it works alongside Siege of
 Dragonspear, EET and other mods. It detects which game it's in and adds that game's blocks. Install it after any mod
 that replaces `ACHIEVEM.BCS` (or, in Icewind Dale, `AR1105.BCS`).
@@ -163,6 +166,7 @@ achievements granted in dialogue (*The Written…*, *The Nether*, *To the…*, *
 | Path | What it is |
 |---|---|
 | `coopach_bg/coopach_bg.tp2` | The WeiDU installer. It adds the right `.baf` for the game to the top of `ACHIEVEM.BCS`, and in Icewind Dale patches `AR1105.BCS`. |
+| `coopach_bg/coopach_bg.ini` | Name, description and links for [Project Infinity](https://github.com/ALIENQuake/ProjectInfinity), which also uses the GitHub releases to check for updates. |
 | `coopach_bg/achievem_top.baf` | The blocks for the Baldur's Gate games, as script source. |
 | `coopach_bg/achievem_top_iwd.baf` | The blocks for Icewind Dale. |
 | `prebuilt/<game>/override/ACHIEVEM.BCS` | The game's own compiled script (v2.6) with the blocks added, for the simple install. |
