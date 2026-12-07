@@ -1,0 +1,11 @@
+BACKUP ~weidu_external/backup/coopach_bg~
+AUTHOR ~https://github.com/Rhiyo~
+VERSION ~v1.0~
+
+BEGIN ~Co-op achievements for every player~
+REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~achievem.bcs~ ~This mod needs an Enhanced Edition game with Steam achievements.~
+
+// Add a re-announce block for every achievement variable to the top of the
+// game's own achievement script, so it works with whatever version is
+// installed (BG:EE, Siege of Dragonspear, BG2:EE, EET) and with other mods.
+EXTEND_TOP ~achievem.bcs~ ~coopach_bg/achievem_top.baf~

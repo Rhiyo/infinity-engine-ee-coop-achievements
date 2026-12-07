@@ -103,6 +103,28 @@ achievements granted in dialogue (*The Written…*, *The Nether*, *To the…*, *
   live multiplayer game yet. Reports, working or not, are welcome in
   [Issues](https://github.com/Rhiyo/infinity-engine-ee-coop-achievements/issues).
 
+## What's in this repository
+
+| Path | What it is |
+|---|---|
+| `coopach_bg/coopach_bg.tp2` | The WeiDU installer. It adds `achievem_top.baf` to the top of the game's `ACHIEVEM.BCS`. |
+| `coopach_bg/achievem_top.baf` | The 209 re-announce blocks, one per achievement, as script source. |
+| `prebuilt/<game>/override/ACHIEVEM.BCS` | The game's own compiled script (v2.6) with the blocks added, for the simple install. |
+| `tools/achievements.txt` | Every achievement variable from `ACHIEVEM.2DA` in BG:EE, SoD and BG2:EE. |
+| `tools/gen.py` | Generates `achievem_top.baf` and the prebuilt `.bcs` files from that list. |
+| `tools/check_bcs.py` | Checks a compiled `.bcs` file parses and prints its block, trigger and action counts. |
+
+### Rebuilding
+
+Needs Python 3. The original `ACHIEVEM.BCS` comes from each game's own files (extract it with Near Infinity or
+WeiDU).
+
+```
+python3 tools/gen.py baf tools/achievements.txt coopach_bg/achievem_top.baf
+python3 tools/gen.py bcs tools/achievements.txt <original ACHIEVEM.BCS> prebuilt/<game>/override/ACHIEVEM.BCS
+python3 tools/check_bcs.py prebuilt/*/override/ACHIEVEM.BCS
+```
+
 ## Troubleshooting
 
 - **Nothing unlocks for joined players:**
