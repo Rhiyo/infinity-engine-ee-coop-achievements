@@ -7,9 +7,17 @@ them unlock for every connected player.
 - **Only the host needs it.** Joined players don't install anything.
 - Works with new and existing saves. Achievements a save earned before the mod was installed can be sent to everyone
   with [one console command](#re-announcing-achievements-a-save-already-has).
-- Doesn't change gameplay, dialogue or any of the game's own script blocks.
+- Doesn't change gameplay or dialogue. The game's own script blocks are left alone, except that in Icewind Dale the
+  four game-completion achievements are [set three times instead of once](#what-the-mod-does).
 
-Download from the [latest release](https://github.com/Rhiyo/infinity-engine-ee-coop-achievements/releases/latest).
+## Official downloads
+
+The mod is only published here and on these Nexus Mods pages:
+
+- **GitHub:** [latest release](https://github.com/Rhiyo/infinity-engine-ee-coop-achievements/releases/latest) (every game)
+- **Nexus Mods:** [Baldur's Gate: Enhanced Edition](https://www.nexusmods.com/baldursgateenhancededition/mods/37) ·
+  [Baldur's Gate II: Enhanced Edition](https://www.nexusmods.com/baldursgate2ee/mods/181) ·
+  [Icewind Dale: Enhanced Edition](https://www.nexusmods.com/icewinddaleenhancededition/mods/12)
 
 ## Install
 
